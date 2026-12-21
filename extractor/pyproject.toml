@@ -1,0 +1,9 @@
+[project]
+name = "parts-extractor"
+version = "1.0.0"
+description = "Cleans spare-parts requests from CSV files and reads them from images with a multimodal LLM"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

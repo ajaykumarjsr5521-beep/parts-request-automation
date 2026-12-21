@@ -1,0 +1,17 @@
+part_number,description,quantity,unit_price,supplier,site
+gt flt 3002, lube oil  filter cartridge,10 pcs,"Rs. 1,450/-",acme parts,madras
+GT-FLT-3002,Lube oil filter cartridge,10,1450,ACME Parts,Chennai
+GT-BRG-1001,Turbine journal bearing,2,18500,Bharat Bearings,Pune
+gt_seal_2040,labyrinth seal ring,6 nos,"6,200",SealTech,baroda
+WT-SNS-5205,Nacelle vibration sensor,2,"₹13,900",Vibrosense,Chennai
+GR-RLY-6120,Protection relay module,3,41000,GridParts,noida
+GR-CB-6010,Circuit breaker auxiliary contact,12,2750,GridParts,Noida
+GT-GSK-7003,Flange gasket set,20 units,980,Sealtech,PUNE
+XX-ABC-9999,Unlisted coupling,1,5200,Local vendor,Chennai
+WT-PIT-4100,Pitch bearing bolt kit,8,3900,WindFix,Vadodara
+GT-FLT-30,Filter,4,1450,ACME Parts,Chennai
+GT-SEAL-2040,Labyrinth seal ring,0,6200,SealTech,Vadodara
+GT-BRG-1001,Turbine journal bearing,3,"INR 21,000",Bharat Bearings,Chennai
+GR-CB-6010,circuit breaker aux contact,12 pcs,2750,gridparts,noida
+WT-SNS-5205,Nacelle vibration sensor,1,12800,Vibrosense,Pune
+GT-FLT-3002,Lube oil filter cartridge,25,1450,ACME Parts,Vadodara
