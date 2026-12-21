@@ -47,7 +47,7 @@ def read_image(path: str, api_key: str | None = None, model: str | None = None, 
     api_key = api_key or os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("Set GEMINI_API_KEY to read images")
-    model = model or os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = model or os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
     mime_type = mimetypes.guess_type(path)[0] or "image/png"
     with open(path, "rb") as handle:
         payload = build_payload(handle.read(), mime_type)
