@@ -1,0 +1,7 @@
+backend/target/
+dashboard/node_modules/
+dashboard/dist/
+extractor/.pytest_cache/
+__pycache__/
+*.pyc
+.env
