@@ -1,0 +1,15 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1d2630; }
+main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 24px; } h2 { font-size: 16px; margin: 0 0 12px; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 16px 0; }
+.kpi, .card { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.kpi-value { font-size: 26px; font-weight: 600; } .kpi-label, .muted { color: #5f6b77; font-size: 13px; }
+.charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e3e7eb; vertical-align: top; }
+.reason { max-width: 320px; } .actions button { margin-right: 6px; }
+button { padding: 6px 12px; border: 0; border-radius: 6px; background: #1565c0; color: #fff; cursor: pointer; }
+button.danger { background: #c62828; }
+.error { color: #c62828; }
+@media (max-width: 900px) { .kpis, .charts { grid-template-columns: 1fr 1fr; } }
